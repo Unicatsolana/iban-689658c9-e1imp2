@@ -1,5 +1,6 @@
 # Fastest Bulk IBAN Checksum Validator
 
+![bounty](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9.svg)
 ![rank](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/Unicatsolana/iban-689658c9-e1imp2/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/Unicatsolana/iban-689658c9-e1imp2/reward.svg)
 
